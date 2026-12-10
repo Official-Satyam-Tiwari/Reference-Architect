@@ -19,7 +19,7 @@ classifiers = [
     "Topic :: Text Processing :: Markup :: LaTeX",
 ]
 dependencies = [
-    "bibtexparser",
+    "bibtexparser<2",
     "aiohttp",
     "pandas",
     "xmltodict",
