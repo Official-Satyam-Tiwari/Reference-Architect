@@ -11,6 +11,8 @@ It also includes an automated re-check loop (`--loop`) that repairs metadata, ge
 
 ---
 
+**Try it in your browser, no install:** [official-satyam-tiwari.github.io/biblioaudit](https://official-satyam-tiwari.github.io/biblioaudit/). Paste or drop a `.bib` file, see which references are verified, need attention or are not found, and download a corrected `.bib`.
+
 ## Example Output
 
 ```text
