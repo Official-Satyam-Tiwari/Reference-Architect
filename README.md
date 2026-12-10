@@ -15,7 +15,7 @@ It also includes an automated re-check loop (`--loop`) that repairs metadata, ge
 
 ```text
 ========================================================================
-  BiblioAudit v2.2.2 - Reference Integrity & Verification System
+  BiblioAudit v2.2.3 - Reference Integrity & Verification System
 ========================================================================
   Cascading Triangulation Matrix: 12 Academic Databases
 
